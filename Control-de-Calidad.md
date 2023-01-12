@@ -1,0 +1,1 @@
+Antes de publicar los mapas, se debe revisar la nomenclatura de bloques, naves, camas y cuadros.
